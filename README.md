@@ -1,10 +1,13 @@
-- 👋 Hi, I’m @SergioCasillo.
-- 👀 I’m interested in video gmaes and programming.
-- 🌱 I’m currently learning software construction and programming logic in java and SQL. 
-- 💞️ I’m looking to collaborate on...
-- 📫 How to reach me: sergiocasillo10@gmail.com
+# Hi there, I'm Sergio Casillo 👋
 
-<!---
-SergioCasillo/SergioCasillo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Software Engineer** focused on building scalable full-stack applications, automating cloud infrastructure, and designing reliable databases.
+
+I enjoy turning complex problems into clean, maintainable code and optimizing how software gets built, deployed, and scaled.
+
+### 🛠️ Tech & Focus Areas
+* **Full-Stack Development:** End-to-end web architecture, APIs, and modern front-end interfaces.
+* **Cloud & DevOps:** Infrastructure, CI/CD pipelines, and deployments on **AWS**.
+* **Databases:** Relational modeling, query optimization, and data management (**SQL / PostgreSQL**).
+
+### 📫 Let's Connect
+* **Email:** [sergiocasillo10@gmail.com](mailto:sergiocasillo10@gmail.com)
